@@ -1,3 +1,5 @@
+// Modified Assignmnet for github 
+
 /**
  * @file democoin.cpp
  * @author [Your Name]
